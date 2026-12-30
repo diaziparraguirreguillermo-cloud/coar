@@ -229,7 +229,7 @@
       {
         "id": "t6-1",
         "menu": "Prospecto 2027",
-        "activo": false,
+        "activo": true,
         "tipo": "imagen",
         "imagen": "imagenes/2027/biblioteca.jpg",
         "ajustar_imagen": true,
