@@ -1,0 +1,1018 @@
+{
+  "pagina": {
+    "titulo": "Colegio de Alto Rendimiento - COAR | Minedu",
+    "descripcion": "Los COAR han sido creados por el Minedu para la atención de estudiantes de alto desempeño de tercero, cuarto y quinto de secundaria.",
+    "imagen_redes": "https://www.minedu.gob.pe/colegios-de-alto-rendimiento/imagenes/banner-pua_redes_2024.jpg",
+    "url": "https://www.minedu.gob.pe/colegios-de-alto-rendimiento/"
+  },
+  "banner": {
+    "activo": true,
+    "imagen": "https://www.minedu.gob.pe/colegios-de-alto-rendimiento/imagenes/2026/setiembre/web-coar-sedes-v2.png",
+    "enlace": "https://admisioncoar.minedu.gob.pe/"
+  },
+  "popup": {
+    "activo": true,
+    "imagen": "imagenes/2027/diciembre/COMUNICADO_RESULTADOS_PRIMERA_FASE_page-0001.jpg",
+    "enlace": "https://www.minedu.gob.pe/colegios-de-alto-rendimiento/pdf/2026/diciembre/RESULTADOS_PRIMERA_FASE_PUA_2027.pdf",
+    "enlace_plataforma": "https://admisioncoar.minedu.gob.pe/"
+  },
+  "comunicado": {
+    "activo": true,
+    "titulo": "",
+    "texto": "",
+    "imagen": "https://www.minedu.gob.pe/colegios-de-alto-rendimiento/imagenes/2026/abril/palmas-debe.png",
+    "alt": "comunicado",
+    "enlace": "pdf/2025/octubre/popup-coar-lima-provincias.pdf",
+    "boton": "Cerrar"
+  },
+  "menu": [
+    {
+      "texto": "Quiénes somos",
+      "enlace": "#somos"
+    },
+    {
+      "texto": "Mundo COAR",
+      "enlace": "#mundocoar"
+    },
+    {
+      "texto": "Oportunidades COAR",
+      "enlace": "#oportunidadescoar"
+    },
+    {
+      "texto": "Admisión",
+      "enlace": "#admision"
+    },
+    {
+      "texto": "Sedes",
+      "enlace": "#sedes"
+    },
+    {
+      "texto": "Galería",
+      "enlace": "#galeriacoar"
+    },
+    {
+      "texto": "Publicaciones",
+      "enlace": "#publicacionescoar"
+    },
+    {
+      "texto": "Sé parte de los COAR",
+      "enlace": "#organizacion"
+    }
+  ],
+  "somos": {
+    "titulo": "Quiénes somos",
+    "pestanas": [
+      {
+        "id": "nav-servicio",
+        "titulo": "Modelo de<br>Servicio Educativo",
+        "activo": true,
+        "contenido": [
+          "<p>El Modelo de Servicio Educativo de los Colegios de Alto Rendimiento (COAR), brinda a los estudiantes con habilidades sobresalientes un servicio educativo pertinente, con calidad y equidad, orientado a potenciar esas habilidades y desarrollar su compromiso con el desarrollo local, regional y nacional.</p>",
+          "<p>La formación en el COAR promueve que las/los estudiantes ejerzan una ciudadanía activa, democrática e intercultural; y diseñen su proyecto de vida, enfatizando su compromiso con el desarrollo de sus comunidades, regiones y país.</p>",
+          "<p>El Estado asume el costo del modelo del servicio educativo de los COAR, mientras dure la etapa formativa (3.er, 4. ° y 5. ° de secundaria).</p>",
+          "<p class=\"titular\">¿Qué proponemos?</p>",
+          "<p>Proponemos un servicio educativo retador, exigente e invitamos a crear conocimiento de manera activa e indagativa.</p>",
+          "<p>Los docentes planifican para promover la construcción activa y reflexiva de conocimiento a través de la indagación, la reflexión, y la deliberación. Gestión de competencias transversales.</p>",
+          "<p>Énfasis del modelo bienestar:</p>",
+          "<ul><li><p>Priorizamos la atención de las necesidades físicas y socioemocionales de los estudiantes.</p></li><li><p>Garantizamos el vínculo positivo de los estudiantes del COAR con el sistema de bienestar del COAR; para su protección y soporte socioemocional.</p></li><li><p>Buscamos favorecer el desarrollo de HSE, autonomía, autorregulación y proyecto de vida.</p></li></ul>",
+          "<p class=\"titular\">Beneficios</p>",
+          "<ul class=\"pb-0 mb-0\"><li><p>Las/los estudiantes desarrollan las competencias del Currículo nacional de la educación básica, a través de un plan de estudios que combina cursos, asesorías académicas, espacios de autoestudio, y talleres recreativos, deportivos, artísticos y tecnológicos.</p></li><li><p>Las/los estudiantes de 4. ° y 5. ° de secundaria desarrollan el Programa del Diploma del Bachillerato Internacional (OBI) que les permite alcanzar un sólido avance académico, social y emocional, para formarse como ciudadanos del mundo y afrontar con éxito los estudios superiores. En 5. ° de secundaria, los estudiantes tienen la oportunidad de postular para obtener el diploma del bachillerato internacional.</p></li><li><p>Las/los estudiantes logran ser usuarios independientes del inglés como una forma de conocimiento que contribuye a obtener información de diversas fuentes internacionales y comunicar sus hallazgos y puntos de vista al mundo.</p></li><li><p class=\"pb-0 mb-0\">Tienen la posibilidad de postular a diversas oportunidades educativas nacionales e internacionales que se difunden durante el año para contribuir a su acceso a la educación superior. Asimismo, desde el COAR se generan convenios con las principales casas de estudios públicas y privadas, a fin de canalizar beneficios para las/los estudiantes que puedan aprovechar de acuerdo con sus intereses académicos.</p></li></ul>"
+        ]
+      },
+      {
+        "id": "nav-estudiantes",
+        "titulo": "Nuestros estudiantes",
+        "activo": true,
+        "contenido": [
+          "<p>Un estudiante de habilidades sobresalientes es aquel que más allá de su rendimiento académico, cuenta con un potencial para expresar altas capacidades y, por lo tanto, requiere de un servicio educativo enriquecido y retador que permita el desarrollo de dichas aptitudes en uno o más campos de la inteligencia humana.</p>",
+          "<p>Este potencial sobresaliente debe identificarse a través del Proceso único de Admisión (PUA) y se transforma en talento efectivo durante los tres años de escolaridad en los COAR, a través de una propuesta pedagógica integral alineada a la política educativa (Currículo Nacional de Educación Básica, Marco del Buen Desempeño Docente, Compromisos de Gestión Escolar) y enriquecida con programas educativos como el Programa del Diploma de Bachillerato Internacional.</p>",
+          "<p>Al término de su vida estudiantil, los estudiantes desarrollan el perfil de egreso del Currículo Nacional de Educación Básica (CNEB) y se posicionan en la sociedad con proyectos de vida retadores para su comunidad, desde una perspectiva local, regional o nacional.</p>"
+        ]
+      },
+      {
+        "id": "nav-mision",
+        "titulo": "Misión y Visión",
+        "activo": true,
+        "contenido": [
+          "<p class=\"titular\">Misión</p>",
+          "<p>Brindar a los estudiantes con habilidades sobresalientes de la Educación Básica Regular de todas las regiones del país, un servicio educativo con altos estándares de calidad nacional e internacional, que propicie el desarrollo destacado de sus competencias, a partir del diálogo respetuoso, crítico e intercultural.</p>",
+          "<p class=\"titular\">Visión</p>",
+          "<p>Ser un modelo educativo referente de calidad académica e innovación educativa, organizacional y de gestión, que contribuya a mejorar la educación pública, formando una comunidad de líderes capaces de contribuir al desarrollo local, regional, nacional y mundial.</p>"
+        ]
+      },
+      {
+        "id": "nav-iso",
+        "titulo": "Certificación ISO",
+        "activo": false,
+        "contenido": [
+          "<p>Los Colegios de Alto Rendimiento de Tacna y La Libertad cuentan con certificaciones ISO (21001:2018) que acreditan la calidad de sus procesos de enseñanza - aprendizaje y del Sistema de Gestión para Organizaciones Educativas del COAR, después de pasar por una rigurosa evaluación de auditoría a cargo de la prestigiosa empresa certificadora Bureau Veritas del Perú. Próximamente, nuevos COAR contarán con esa certificación.</p>",
+          "<p>Nuestra institución cumple con los compromisos de satisfacer la responsabilidad social a través de proyectos que desarrollan los profesionales y estudiantes de los COAR y de fomentar el respeto hacia la propiedad intelectual en las actividades de investigación de los estudiantes, docentes y demás profesionales, en el marco de la probidad académica.</p>",
+          "<p>Estamos comprometidos con el cumplimiento estricto de la Ley General de Educación; así como las normas vigentes provistas por el Ministerio de Educación y otros requisitos voluntarios asumidos.</p>"
+        ]
+      }
+    ]
+  },
+  "cifras": {
+    "titulo": "Los COAR en cifras",
+    "tarjetas": [
+      {
+        "titulo": "Estudiantes COAR",
+        "datos": [
+          {
+            "texto": "Mujeres",
+            "valor": "50%"
+          },
+          {
+            "texto": "Hombres",
+            "valor": "50%"
+          }
+        ]
+      },
+      {
+        "titulo": "Condición Social",
+        "datos": [
+          {
+            "texto": "Pobre o pobre extremo",
+            "valor": "50%"
+          }
+        ],
+        "linea_inferior": true
+      },
+      {
+        "titulo": "Ruralidad",
+        "datos": [
+          {
+            "texto": "Rural",
+            "valor": "31%"
+          },
+          {
+            "texto": "Urbana",
+            "valor": "69%"
+          }
+        ]
+      },
+      {
+        "titulo": "Lengua Originaria",
+        "datos": [
+          {
+            "texto": "Habla una lengua originaria",
+            "valor": "11%"
+          }
+        ]
+      }
+    ],
+    "egresados": {
+      "total": "21438",
+      "texto": "Egresados<br>2010 - 2025",
+      "destinos": [
+        {
+          "valor": "97%",
+          "texto": "Estudia en el Perú"
+        },
+        {
+          "valor": "3%",
+          "texto": "Estudia en el extranjero"
+        }
+      ]
+    },
+    "bachillerato": {
+      "titulo": "Bachillerato Internacional",
+      "cantidad": "911",
+      "unidad": "Estudiantes",
+      "texto": "obtuvieron el Bachillerato<br>Internacional",
+      "porcentaje": "58%",
+      "porcentaje_texto": "del total<br>de matriculados (1577)<br>obtuvieron este diploma",
+      "nota": "*Resultados IB 2025"
+    }
+  },
+  "mundo": {
+    "titulo": "Mundo COAR",
+    "texto": "Nuestros estudiantes y egresados son el corazón de los Colegios de Alto Rendimiento. Conocer sus experiencias y logros, a través de historias y testimonios llenos de superación y esfuerzo, nos motivan para continuar con este modelo de servicio educativo que permite obtener mejores oportunidades educativas y es fundamental para el desarrollo de nuestra sociedad.",
+    "video": "https://www.youtube.com/embed/ytLWZRkxZvU",
+    "botones": [
+      {
+        "texto": "Ver más videos",
+        "enlace": "videos-coar/"
+      },
+      {
+        "texto": "Ver testimonios",
+        "enlace": "oportunidades.php#egresados"
+      }
+    ]
+  },
+  "oportunidades": {
+    "titulo": "Oportunidades COAR",
+    "parrafos": [
+      "Conoce de manera detallada los beneficios y el modelo de servicio educativo que ofrecen los Colegios de Alto Rendimiento.",
+      "Además, entérate de las actividades y oportunidades en el calendario y conoce a nuestros aliados con quienes venimos trabajando, para ofrecer un servicio educativo acorde a las expectativas de nuestros estudiantes."
+    ],
+    "video": "https://www.youtube.com/embed/TpXgAHGxSlQ",
+    "botones": [
+      {
+        "texto": "Calendario",
+        "enlace": "oportunidades.php#calendario"
+      },
+      {
+        "texto": "Aliados",
+        "enlace": "oportunidades.php#aliados"
+      }
+    ]
+  },
+  "admision": {
+    "titulo": "ADMISIÓN",
+    "anio": "2027",
+    "historial": {
+      "texto": "Historial PUA",
+      "enlace": "pua.php"
+    },
+    "secciones": [
+      {
+        "id": "t6-1",
+        "menu": "Prospecto 2027",
+        "activo": true,
+        "tipo": "imagen",
+        "imagen": "imagenes/2027/biblioteca.jpg",
+        "ajustar_imagen": true,
+        "titulo": "",
+        "texto": "Los Colegios de Alto Rendimiento (COAR) ofrecen a los estudiantes con habilidades sobresalientes un servicio educativo de calidad, pertinente y equitativo, orientado a fortalecer su liderazgo, desarrollar competencias para la vida y prepararlos para afrontar los retos del mundo actual, con compromiso hacia el desarrollo local, regional y nacional.",
+        "boton": "Descarga aquí",
+        "enlace": "pdf/2027/PROSPECTO_2027v2.pdf"
+      },
+      {
+        "id": "t6-2",
+        "menu": "Bases PUA",
+        "activo": true,
+        "tipo": "texto",
+        "titulo": "Bases 2027",
+        "texto": "Consulta las bases del PUA 2027 aprobadas mediante Resolución Viceministerial<br>N.° 181-2026-MINEDU y conoce los requisitos, las etapas del proceso, los criterios de evaluación y toda la información que debes tener en cuenta para postular a los COAR.",
+        "boton": "Descarga las bases aquí",
+        "enlace": "pdf/2027/RVMN1812026MINEDU.pdf"
+      },
+      {
+        "id": "t6-3",
+        "menu": "Requisitos",
+        "activo": true,
+        "tipo": "lista",
+        "introduccion": "Para participar en el PUA 2027, los estudiantes deben acreditar los siguientes requisitos:",
+        "items": [
+          "Haber culminado el 1.er grado y estar matriculado en el 2.° grado de secundaria en una institución educativa (I. E.) pública de Educación Básica Regular (EBR).",
+          "Haber ocupado uno de los diez (10) primeros puestos en 1.er grado de secundaria o haber sido ganadores en la etapa DRE (regional) durante el 1.er grado (2025) o el 2.°grado (2026) de secundaria de uno de los concursos educativos o juegos escolares del Minedu aprobados mediante resolución viceministerial.",
+          "Contar con nacionalidad peruana o en el caso de ser de nacionalidad extranjera contar con los documentos exigidos por la autoridad competente.",
+          "Tener como máximo 15 (quince) años cumplidos hasta el 31 de marzo de 2027.",
+          "Contar con la autorización del padre o madre de familia, tutor o apoderado legal, registrada en la ficha de inscripción para postular."
+        ],
+        "cierre": ""
+      },
+      {
+        "id": "t6-4",
+        "menu": "¿Cómo postular?",
+        "activo": true,
+        "tipo": "lista",
+        "introduccion": "La inscripción al PUA 2027 es gratuita y virtual. El padre, la madre, el tutor o el apoderado legal del postulante es responsable de realizar el registro y verificar que se cumpla con los requisitos establecidos en las bases.<br><br>El proceso de inscripción comprende los siguientes pasos:",
+        "items": [
+          "Ingresa a la plataforma oficial: la inscripción se realiza únicamente a través de la plataforma oficial: https://admisioncoar.minedu.gob.pe/",
+          "Revisa el cumplimiento de requisitos: la plataforma valida el cumplimiento de requisitos del postulante y, si cumple con todo lo solicitado, se continuará con su inscripción.",
+          "Ingresa tus datos: completa el formulario de inscripción, ingresando los datos que solicite la plataforma.",
+          "Elige un COAR: selecciona solo un COAR entre las opciones que muestre la plataforma, de acuerdo al lugar de residencia declarado o la institución educativa donde estudia el postulante.",
+          "Revisa tus datos: la plataforma permitirá revisar un resumen de los datos ingresados. De encontrar inconsistencias en los datos ingresados, indicará lo que se debe corregir.",
+          "Descarga la constancia de inscripción: al finalizar el registro, la plataforma generará automáticamente la constancia de inscripción y las declaraciones juradas correspondientes. Descarga estos documentos y verifica que la información sea correcta. La emisión de la constancia acredita la culminación válida del proceso de inscripción."
+        ],
+        "cierre": "¿Necesitas ayuda para la inscripción?<br><br>Si tienes dificultades durante la inscripción, puedes solicitar orientación al personal acreditado del COAR, al especialista de la UGEL de tu jurisdicción o al director de la institución educativa de origen donde el postulante está matriculado en segundo grado de secundaria.<br><br>¡IMPORTANTE!<br>Antes de completar la inscripción, revisa las bases y el prospecto del PUA 2027 para conocer los requisitos, las fechas y las condiciones del proceso."
+      },
+      {
+        "id": "t6-5",
+        "menu": "Cronograma",
+        "activo": true,
+        "tipo": "cronograma",
+        "filas": [
+          {
+            "etapa": "Difusión y Convocatoria",
+            "inicio": "30/10/2026",
+            "final": "01/11/2026",
+            "resaltado": "destacada"
+          },
+          {
+            "etapa": "Inscripción en la plataforma",
+            "inicio": "02/11/2026",
+            "final": "24/11/2026",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Publicación de listas de postulantes aptos",
+            "inicio": "27/11/2026",
+            "final": "",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Recepción de reclamos etapa de inscripción",
+            "inicio": "28/11/2026",
+            "final": "30/11/2026",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Respuesta de reclamos etapa de inscripción",
+            "inicio": "01/12/2026",
+            "final": "03/12/2026",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Evaluación Fase I",
+            "inicio": "13/12/2026",
+            "final": "",
+            "resaltado": "destacada"
+          },
+          {
+            "etapa": "Publicación de resultados de la fase I",
+            "inicio": "21/12/2026",
+            "final": "",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Recepción de reclamos de la fase I",
+            "inicio": "22/12/2026",
+            "final": "",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Respuesta de reclamos de la fase I",
+            "inicio": "23/12/2026",
+            "final": "",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Evaluación Fase II",
+            "inicio": "13/01/2027",
+            "final": "16/01/2027",
+            "resaltado": "destacada"
+          },
+          {
+            "etapa": "Publicación de resultados finales",
+            "inicio": "25/01/2027",
+            "final": "",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Recepción de reclamos finales",
+            "inicio": "26/01/2027",
+            "final": "",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Respuesta de reclamos (Resultados finales)",
+            "inicio": "27/01/2027",
+            "final": "",
+            "resaltado": ""
+          },
+          {
+            "etapa": "Asignación de vacantes y traslado de Matrícula",
+            "inicio": "15/02/2027",
+            "final": "01/03/2027",
+            "resaltado": "critica"
+          }
+        ]
+      },
+      {
+        "id": "t6-7",
+        "menu": "Preguntas frecuentes",
+        "activo": true,
+        "tipo": "preguntas",
+        "grupos": [
+          {
+            "titulo": "",
+            "texto": "",
+            "preguntas": [
+              {
+                "pregunta": "¿Cuándo iniciarán las inscripciones?",
+                "respuesta": [
+                  "<p>Las inscripciones al PUA 2027 inician el 2 noviembre de 2026 y culminan el 24 de noviembre de 2026.</p>"
+                ]
+              },
+              {
+                "pregunta": "¿Cuántas vacantes ofrece el PUA 2027 para los COAR?",
+                "respuesta": [
+                  "<p>El PUA ofrece 2698 vacantes para los Colegios de Alto Rendimiento. El número de vacantes está sujeto a la capacidad de aforo de cada COAR.</p>"
+                ]
+              },
+              {
+                "pregunta": "¿Cuáles son las etapas del PUA 2027?",
+                "respuesta": [
+                  "<p>El PUA 2027 contempla las siguientes etapas:</p>",
+                  "<ol class=\"list-num pl-3\"><li><p>Convocatoria</p></li><li><p>Inscripción</p></li><li><p>Evaluación</p></li><li><p>Publicación de resultados</p></li><li><p>Confirmación de vacantes</p></li><li><p>Proceso de matrícula</p></li></ol>"
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "SOBRE LA INSCRIPCIÓN",
+            "texto": "",
+            "preguntas": [
+              {
+                "pregunta": "¿Cuáles son los requisitos para la inscripción?",
+                "respuesta": [
+                  "<p>Para participar en el PUA 2027, los estudiantes deben cumplir conjuntamente los siguientes requisitos:</p>",
+                  "<ul class=\"requisitos-lista\"><li><p>Haber culminado el 1<sup>er</sup> y estar matriculado en el 2.° grado de secundaria en una institución educativa pública de Educación Básica Regular (EBR).</p></li><li><p>Haber ocupado uno de los diez (10) primeros puestos en 1<sup>er</sup> grado de secundaria o haber sido ganador, en la etapa nacional, durante el 1<sup>er</sup> grado de secundaria (2024) o haber sido ganadores en la etapa DRE (regional) durante el 1<sup>er</sup> grado (2025) o en 2.° grado (2026) de secundaria de uno de los concursos educativos o juegos escolares del Minedu aprobados mediante resolución viceministerial .</p></li><li><p>Tener nacionalidad peruana o, en el caso de ser de nacionalidad extranjera, contar con los documentos exigidos por la autoridad competente.</p></li><li><p>Tener como máximo quince (15) años cumplidos hasta el 31 de marzo de 2027.</p></li><li><p>Contar con la autorización del padre o madre de familia, tutor o apoderado legal, registrada en la ficha de inscripción para postular.</p></li></ul>"
+                ]
+              },
+              {
+                "pregunta": "¿Cómo inscribo a un estudiante en el PUA 2027?",
+                "respuesta": [
+                  "<ul><li><p>La inscripción es voluntaria, gratuita y se realiza exclusivamente de manera virtual, en la plataforma de admisión (https://admisioncoar.minedu.gob.pe/). Esta será considerada válida únicamente si el postulante cumple con los requisitos establecidos en las bases para el desarrollo del PUA 2027.</p></li><li><p>Los padres, madres de familia, tutores o apoderados legales del postulante son responsables de realizar la inscripción. Este proceso se efectúa de manera virtual a través de la plataforma de admisión (https://admisioncoar.minedu.gob.pe/), y consiste en completar la ficha de inscripción con los datos requeridos.</p></li><li><p>La plataforma de admisión permite seleccionar únicamente el COAR más cercano (colindante) al lugar de residencia declarado o la IE de procedencia. Las opciones disponibles se desplegarán y el postulante podrá elegir solo un COAR para su postulación.</p></li><li><p>Si presenta alguna dificultad durante la inscripción, el interesado puede solicitar asistencia al personal del COAR, al especialista de la UGEL de la jurisdicción o al director de la IE en la que el postulante está matriculado en el 2. ° grado de educación secundaria de la EBR (IE de origen).</p></li><li><p>Concluida la inscripción, la plataforma de admisión generará automáticamente una constancia de inscripción y las declaraciones juradas correspondientes, en las que consta el conocimiento y aceptación de las bases del proceso. La constancia de inscripción contiene un código único de inscripción que permite al postulante acceder a los resultados del proceso.</p></li></ul>"
+                ]
+              },
+              {
+                "pregunta": "¿La postulación tendrá algún costo?",
+                "respuesta": [
+                  "<p>No. La inscripción y la participación en las etapas del PUA 2027 son totalmente gratuitas y se realizan de forma virtual.</p>"
+                ]
+              },
+              {
+                "pregunta": "¿Se puede matricular en el COAR a aquellos estudiantes que no han sido promovidos en el año 2026?",
+                "respuesta": [
+                  "<p>No, de acuerdo al numeral 5.3.6 inciso iii) se indica que, como parte del proceso de matrícula, se verificará la condición de promovido de manera automática con el SIAGIE y de verificarse que el ingresante no ha sido promovido por su IE de origen, perderá automáticamente su condición de ingresante.</p>"
+                ]
+              },
+              {
+                "pregunta": "¿Cómo sé si estoy entre los 10 primeros puestos en 1.er grado de secundaria para inscribirme?",
+                "respuesta": [
+                  "<p>El cálculo de los 10 primeros puestos en 1.er grado de secundaria (2025) lo realiza la DEBEDSAR, conforme a lo dispuesto en la RM 094-2020-MINEDU y sus modificatorias.<br>La información estará cargada en la plataforma de registro del postulante. Al finalizar el registro, se informará inmediatamente si cumples con los requisitos. Si no los cumples, se indicará con qué requisitos no cumpliste.<br>La plataforma del PUA es la única fuente que valida si el postulante cumple con los requisitos de admisión establecidos en las bases.</p>"
+                ]
+              },
+              {
+                "pregunta": "¿El director o los docentes de mi IE pueden brindarme el orden de mérito en el que me encuentro?",
+                "respuesta": [
+                  "<p>No. El director o los docentes de las instituciones educativas no realizan ese cálculo. Sin embargo, si consideras que tuviste un buen desempeño en 1.er grado de secundaria (2025), ingresa a la plataforma y verifica si cumples los requisitos para postular.</p>"
+                ]
+              },
+              {
+                "pregunta": "Si en mi región hay un COAR, ¿puedo elegir a qué COAR quiero postular?",
+                "respuesta": [
+                  "<p>Si en la región donde vives funciona un COAR (por ejemplo, Tacna), puedes postular al COAR Tacna o a un COAR ubicado en la región o regiones colindantes a tu lugar de residencia o a la IE de origen. Esta información deberás incluirla durante tu inscripción.</p>"
+                ]
+              },
+              {
+                "pregunta": "¿Puedo participar en el PUA 2027 si mis padres, tutor legal o apoderado no autorizan mi inscripción?",
+                "respuesta": [
+                  "<p>No. Para participar en el PUA 2027, es indispensable contar con la autorización del padre, la madre, el tutor o el apoderado legal. Por ello, se les solicita la firma en la ficha de inscripción.</p>"
+                ]
+              },
+              {
+                "pregunta": "Si tengo inconvenientes para registrar a mi hijo, ¿dónde puedo solicitar ayuda?",
+                "respuesta": [
+                  "<p>El padre, madre, tutor legal o apoderado puede solicitar asistencia al personal del COAR de su región, al especialista de la UGEL de la jurisdicción de la IE o al director de la IE en la que estudia su hijo.</p>",
+                  "<p>También puedes llamar o enviar mensajes vía WhatsApp a los números de atención de mesa de ayuda, de lunes a viernes de 8:30 a. m. a 5:30 p. m.</p>"
+                ]
+              },
+              {
+                "pregunta": "¿Cuándo es el último día para la inscripción?",
+                "respuesta": [
+                  "<p>La inscripción se realizará hasta las 23:59:59 horas del 24 de noviembre de 2026.</p>"
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "SOBRE LA EVALUACIÓN",
+            "texto": "",
+            "preguntas": [
+              {
+                "pregunta": "¿Cómo será la evaluación?",
+                "respuesta": [
+                  "<ul><li><p>La evaluación tiene por finalidad identificar a los postulantes que demuestren un alto potencial para desarrollar sus competencias, de acuerdo al Currículo Nacional de la Educación Básica (CNEB).</p></li><li><p>El proceso de evaluación está a cargo del Minedu, a través de la DEBEDSAR y se realiza de manera descentralizada en dos fases de evaluación presenciales, en locales ubicados en cada región, garantizando la participación de los postulantes en igualdad de condiciones y oportunidades.</p></li><li><p>Ante causas fortuitas o de fuerza mayor, la DEBEDSAR adoptará acciones de contingencia y coordinará con instituciones públicas o privadas para garantizar la adecuada implementación de las etapas del proceso.</p></li></ul>",
+                  "<p class=\"font-GothamRounded-Medium\">Fases de evaluación</p>",
+                  "<p>La evaluación se desarrollará en dos fases:</p>",
+                  "<div class=\"pl-2\"><p class=\"font-GothamRounded-Medium\">Primera fase: presencial</p><ul class=\"list-disc pl-3\"><li><p>Participan los postulantes declarados aptos en la etapa de inscripción, según el listado oficial publicado por el Minedu, a través de la DEBEDSAR, en la página web <a href=\"https://www.minedu.gob.pe/colegios-de-alto-rendimiento/\"> (https://www.minedu.gob.pe/colegios-de-alto-rendimiento/). </a></p></li><li><p>La evaluación se realiza de forma presencial mediante una prueba estandarizada, que evalúa capacidades priorizadas de las competencias asociadas a las áreas curriculares de Comunicación y Matemática del CNEB.</p></li><li><p>Para la evaluación, el postulante recibe un cuadernillo de preguntas y una ficha óptica, en la cual debe registrar sus respuestas. La calificación se realiza exclusivamente a partir de lo consignado en la ficha; por lo que el postulante es responsable de completar correctamente sus datos personales y marcar adecuadamente sus respuestas.</p></li><li><p>Cada respuesta correcta otorga un (1) punto y no se asignan puntos en contra por las respuestas incorrectas o no respondidas. El puntaje de la prueba corresponde al número de respuestas correctas obtenidas por el postulante y puede alcanzar un máximo de cincuenta (50) puntos.</p></li></ul><br><p class=\"font-GothamRounded-Medium\">Segunda fase: presencial</p><ul class=\"list-disc pl-3\"><li><p>¿Quiénes participan?</p></li><li><p>Acceden a la segunda fase los postulantes que hayan superado la primera fase y cumplan conjuntamente las siguientes condiciones: <ul><li><p>Haber obtenido un puntaje igual o mayor a veintiséis (26) puntos en la primera fase, incluidos los puntajes adicionales asignados por condiciones de vulnerabilidad, cuando corresponda.</p></li><li><p>Ubicarse, según el orden de mérito, dentro del número máximo de postulantes convocados para el COAR al que postulan. Este número equivale a 1.5 veces el número de vacantes disponibles e incluye a quienes empaten en el último lugar del ranking.</p></li><li><p>Los postulantes que no alcancen el puntaje mínimo de veintiséis (26) puntos, en ningún caso acceden a la segunda fase, aun cuando no se complete el número máximo de convocados o queden vacantes disponibles en un determinado COAR.</p></li></ul></p></li><li><p>En esta fase se realiza una evaluación de las habilidades socioemocionales, motivacionales, de autonomía y aspectos de convivencia requeridas en el marco del perfil del estudiante COAR. La evaluación se lleva a cabo a través de una entrevista personal, presencial y tiene carácter eliminatorio.</p></li><li><p>De manera complementaria a la evaluación de habilidades socioemocionales, se realiza la evaluación del dominio de una lengua originaria, dirigida a los postulantes que provienen de una IE pública de EBR que no forme parte del Registro Nacional de Instituciones Educativas que brindan el servicio de Educación Intercultural Bilingüe (RNIIEE EIB) y que dominen una lengua originaria. La participación es voluntaria y debe solicitarse expresamente durante la inscripción.<br>Esta evaluación consiste en una entrevista personal a cargo del personal que designe la Dirección General de Educación Básica Alternativa, Intercultural Bilingüe y de Servicios Educativos en el Ámbito Rural (DIGEIBIRA). El resultado de dicha evaluación tiene carácter valorativo y su aprobación es un requisito indispensable para la asignación del puntaje adicional por dominio de lengua originaria, previsto en las presentes bases, el cual se sumará al puntaje final de la segunda fase.</p></li></ul></div>"
+                ]
+              },
+              {
+                "pregunta": "¿Los diez primeros puestos son de mi sección (aula) o de mi grado?",
+                "respuesta": [
+                  "<p>Pueden postular los estudiantes que ocuparon los diez primeros puestos de toda la institución educativa, es decir considerando todas las secciones del grado.</p>"
+                ]
+              },
+              {
+                "pregunta": "Si uno de los diez primeros puestos de mi grado declina en su intención de postular en el PUA, ¿esto habilitaría al siguiente en la lista para poder postular?",
+                "respuesta": [
+                  "<p>No. Si un estudiante que cumple los requisitos decide declinar su postulación, esto no faculta a postular a los estudiantes que ocupan los siguientes puestos.</p>"
+                ]
+              },
+              {
+                "pregunta": "¿Quiénes pueden obtener puntaje adicional?",
+                "respuesta": [
+                  "<ul><li><p>El PUA contempla la asignación de puntajes adicionales a los postulantes que acrediten condiciones de vulnerabilidad.</p></li><li><p>La acreditación de estas condiciones es responsabilidad del padre o madre de familia, tutor o apoderado legal del postulante, quienes deben realizar los registros correspondientes de manera oportuna ante las entidades competentes. La fecha de corte para el registro será al finalizar la fase de inscripción.</p></li><li><p>Con el objetivo de promover el ingreso a los COAR de estudiantes en condición de pobreza o pobreza extrema monetaria, procedentes de ámbitos rurales, con discapacidad, provenientes de II.EE. de Educación Intercultural Bilingüe (EIB) o que demuestren el dominio de una lengua originaria, la DEBEDSAR asigna un puntaje adicional de acuerdo a los siguientes criterios:</p></li><p class=\"font-GothamRounded-Medium\">Puntaje adicional primera fase:</p><li><p>Condición de pobreza o pobreza extrema según el Sistema de Focalización de Hogares (SISFOH) del Organismo de Focalización e Información Social-MIDIS</p></li><li><p>Postulantes que culminaron entre el 6.° grado de primaria y/o el 2.° grado de secundaria en una IE identificada por el Minedu como rural o que implemente el MSE de Secundaria con Residencia Estudiantil o el MSE de Secundaria en Alternancia o el MSE de Secundaria Tutorial. (Consultar el padrón en: http://escale.minedu.gob.pe/padron-de-iiee)</p></li><p class=\"font-GothamRounded-Medium\">Puntaje adicional segunda fase:</p><li><p>Postulantes con certificado de discapacidad, de acuerdo con la Ley 29973, Ley de la Persona con Discapacidad.</p></li><li><p>Postulantes que culminaron el 6.° grado de primaria y/o el 2.° grado de secundaria en una IE de EIB y que se encuentren en el RNIIEE EIB.</p></li><li><p>Postulantes de una IE pública de EBR que no forme parte del RNIIEE EIB y que demuestren dominio de una lengua originaria peruana a través de la entrevista.</p></li></ul>"
+                ]
+              },
+              {
+                "pregunta": "¿Quiénes pueden acceder a cuotas de ingreso del Programa de Reparaciones en Educación (PRED)?",
+                "respuesta": [
+                  "<p>En el marco de la Ley 28592, Ley que crea el Plan Integral de Reparaciones, el PUA contempla diez (10) vacantes a nivel nacional para los beneficiarios del Programa de Reparación en Educación (PRED). Estas vacantes se asignan por orden de mérito entre los postulantes aptos que acrediten dicha condición y superen la evaluación de la fase I y II, hasta completar el número establecido a nivel nacional.</p>"
+                ]
+              },
+              {
+                "pregunta": "¿Cuándo sabré los resultados finales?",
+                "respuesta": [
+                  "<p>Luego de la evaluación, la publicación de la lista final de ingresantes a los COAR se dará a conocer el 25 de enero de 2026.</p>"
+                ]
+              },
+              {
+                "pregunta": "Si mi hijo logra ingresar, ¿podrá trasladarse a otra provincia a estudiar?",
+                "respuesta": [
+                  "<p>Si el postulante ingresó al COAR seleccionado (el cual puede estar ubicado en la región o regiones colindantes a la IE de origen o lugar de residencia del postulante, tal como aparece consignado en la ficha de inscripción del PUA), deberá esperar que se notifique la confirmación de la vacante por el director general del COAR, aceptarla y presentarse al COAR que ingresó.</p>"
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "SOBRE LA ATENCIÓN DE RECLAMOS",
+            "texto": "Los postulantes a los COAR podrán presentar sus consultas y reclamos de acuerdo con el cronograma y etapa del PUA que corresponda. Los reclamos se realizan en la plataforma.",
+            "preguntas": [
+              {
+                "pregunta": "¿Cómo puedo presentar un reclamo?",
+                "respuesta": [
+                  "<p>Las consultas o reclamos podrán ser presentados por el padre/madre, tutor legal/apoderado de los postulantes, en los plazos establecidos, a través de la sección \"Reclamos\" en la plataforma de admisión <a href=\"http://admisioncoar.minedu.gob.pe/\"> (http://admisioncoar.minedu.gob.pe/).</a> que constituye el único medio habilitado para este fin.</p>"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "t6-9",
+        "menu": "Postulantes aptos",
+        "activo": true,
+        "tipo": "imagen",
+        "imagen": "imagenes/2026/febrero/ft5.png",
+        "ajustar_imagen": false,
+        "titulo": "Postulantes aptos",
+        "texto": "Revisa la lista de postulantes aptos que rendirán la evaluación de la primera fase.",
+        "boton": "Descarga aquí",
+        "enlace": "pdf/2027/LISTA_DE POSTULANTES_APTOS_PUA_2027_FINAL_2.pdf"
+      },
+      {
+        "id": "t6-10",
+        "menu": "Resultados de la primera fase",
+        "activo": true,
+        "tipo": "imagen",
+        "imagen": "imagenes/2026/febrero/fase1.png",
+        "ajustar_imagen": true,
+        "titulo": "Resultados de la primera Fase",
+        "texto": "Revisa la lista de resultados de la primera fase de evaluación del Proceso Único de Admisión 2027. La lista identifica a los postulantes que pasan a la segunda fase de evaluación.",
+        "boton": "Descarga aquí",
+        "enlace": "pdf/2026/diciembre/RESULTADOS_PRIMERA_FASE_PUA_2027.pdf"
+      },
+      {
+        "id": "t6-13",
+        "menu": "Locales de evaluación fase I",
+        "activo": false,
+        "tipo": "imagen",
+        "imagen": "imagenes/2026/febrero/ft4.png",
+        "ajustar_imagen": false,
+        "titulo": "Locales de evaluación - fase I",
+        "texto": "Conoce aquí los locales de evaluación habilitados a nivel nacional, donde los postulantes aptos rendirán la primera fase de evaluación del Proceso Único de Admisión COAR 2026.",
+        "boton": "Descarga aquí",
+        "enlace": "pdf/2026/home/lista-de-locales-de-evaluacion-fase-i.pdf"
+      },
+      {
+        "id": "t6-11",
+        "menu": "Locales de evaluación fase II",
+        "activo": false,
+        "tipo": "imagen",
+        "imagen": "imagenes/2026/febrero/locales2.png",
+        "ajustar_imagen": true,
+        "titulo": "Locales de evaluación Fase II",
+        "texto": "Revisa la lista de locales de evaluación Fase II",
+        "boton": "Descarga aquí",
+        "enlace": "pdf/2026/febrero/sedes-eval.pdf"
+      },
+      {
+        "id": "t6-12",
+        "menu": "Resultados finales",
+        "activo": false,
+        "tipo": "imagen",
+        "imagen": "imagenes/2026/febrero/fase2.png",
+        "ajustar_imagen": true,
+        "titulo": "Resultados finales",
+        "texto": "Revisa la lista final de ingresantes a las 25 sedes de los COAR para confirmar tu vacante de ingreso y matricularte.",
+        "boton": "",
+        "enlace": ""
+      },
+      {
+        "id": "t6-8",
+        "menu": "Contáctanos",
+        "activo": true,
+        "tipo": "contacto",
+        "imagen": "imagenes/2027/contactanos.jpg",
+        "alt": "Estudiantes COAR en laboratorio",
+        "titulo": "Mesa de ayuda central",
+        "datos": [
+          {
+            "icono": "fa-brands fa-whatsapp",
+            "contenido": "<a href=\"https://wa.me/51989183099\" target=\"_blank\" rel=\"noopener noreferrer\">989 183 099</a> / <a href=\"https://wa.me/51983098942\" target=\"_blank\" rel=\"noopener noreferrer\">983 098 942</a> / <a href=\"https://wa.me/51989183703\" target=\"_blank\" rel=\"noopener noreferrer\">989 183 703</a>"
+          },
+          {
+            "icono": "fa-solid fa-phone",
+            "contenido": "<a href=\"tel:+5116155802\">01 6155802</a> / <a href=\"tel:+5116155890\">01 6155890</a> (solo llamadas)"
+          },
+          {
+            "icono": "fa-regular fa-envelope",
+            "contenido": "<a href=\"mailto:admisioncoar@minedu.gob.pe\">admisioncoar@minedu.gob.pe</a>"
+          },
+          {
+            "icono": "fa-regular fa-clock",
+            "contenido": "Lunes a viernes de 8:30 a. m. a 5:00 p. m."
+          }
+        ],
+        "boton": "Descarga directorio en regiones",
+        "enlace": "pdf/2027/NUMEROS-REGIONES-2027.pdf"
+      },
+      {
+        "id": "t6-6",
+        "menu": "Directorio regional",
+        "activo": false,
+        "tipo": "texto",
+        "titulo": "Directorio regional 2026",
+        "texto": "Encuentra los números de contacto de tu COAR",
+        "boton": "Aquí",
+        "enlace": "pdf/2026/directorio/regiones-numeros.pdf"
+      }
+    ]
+  },
+  "sedes": {
+    "titulo": "Sedes",
+    "texto": "Los COAR cuentan con 25 sedes en todo el país, atendiendo a una<br>población de más de 7,500 estudiantes de 3.°, 4.° y 5.° de secundaria.",
+    "indicacion": "Selecciona tu región en el mapa para obtener información de la sede.",
+    "lista": [
+      {
+        "region": "AYACUCHO",
+        "nombre": "COAR Ayacucho",
+        "direccion": "Jirón Mariano Ruiz 150, altura de la Alameda Valdelirios",
+        "referencia": "Ex Colegio Primario San Ramón",
+        "correo": "dirgecoarayacucho@minedu.gob.pe",
+        "mapa_id": "ayacucho",
+        "mapa_coordenadas": "230,414,242,409,244,406,250,403,249,399,250,396,238,380,245,379,246,377,259,379,261,379,265,381,264,381,267,387,273,399,282,409,280,410,269,405,265,412,270,420,269,424,276,430,275,432,276,447,283,451,289,445,299,448,296,452,294,455,290,470,286,469,285,469,282,472,277,474,270,473,266,475,263,474,258,473,252,469,252,468,245,466,249,466,248,466,247,463,244,460,247,460,241,455,244,451,231,453,231,449,231,439,235,435,243,426,238,424,233,416"
+      },
+      {
+        "region": "APURÍMAC",
+        "nombre": "COAR Apurímac",
+        "direccion": "Jirón Tupac Amaru s/n, Pairaca",
+        "referencia": "IESTP Chalhuanca",
+        "correo": "dirgecoarapurimac@minedu.gob.pe",
+        "mapa_id": "apurimac",
+        "mapa_coordenadas": "265,404,271,417,269,419,275,425,278,431,278,447,288,445,292,441,297,443,311,445,310,434,319,431,317,419,318,415,310,411,304,408,292,404,280,407"
+      },
+      {
+        "region": "ÁNCASH",
+        "nombre": "COAR Áncash",
+        "direccion": "Sector Llacsahuanca, a 120 m del puente Cátac",
+        "referencia": "IE César Vallejo",
+        "correo": "dirgecoarancash@minedu.gob.pe",
+        "mapa_id": "ancash",
+        "mapa_coordenadas": "128,264,119,263,113,274,112,282,101,289,100,295,104,302,108,312,112,319,129,345,128,341,130,340,130,339,138,348,140,342,148,341,146,336,150,327,159,330,148,310,156,299,158,292,152,290,142,281,135,272"
+      },
+      {
+        "region": "AREQUIPA",
+        "nombre": "COAR Arequipa",
+        "direccion": "Calle Teodoro Valcarcel 300, urb. 15 de agosto",
+        "referencia": "IE José Teobaldo Paredes Valdez",
+        "correo": "dirgecoararequipa@minedu.gob.pe",
+        "mapa_id": "arequipa",
+        "mapa_coordenadas": "301,502,317,508,337,519,343,521,348,519,352,512,341,504,346,501,349,497,362,493,363,481,361,471,361,469,358,463,354,460,350,453,343,454,344,453,338,451,334,453,322,442,321,447,319,449,304,446,305,445,299,448,297,452,292,455,294,458,290,466,285,471,280,471,274,473,270,473,256,471,248,467,243,466,237,476,275,495,283,497"
+      },
+      {
+        "region": "AMAZONAS",
+        "nombre": "COAR Amazonas",
+        "direccion": "Avenida Blas Valera 479",
+        "referencia": "IE 18109 Luis Germán Mendoza Pizarro",
+        "correo": "dirgecoaramazonas@minedu.gob.pe",
+        "mapa_id": "amazonas",
+        "mapa_coordenadas": "85,151,82,164,84,161,85,169,85,178,87,186,87,185,88,192,86,202,96,209,100,212,103,215,112,229,117,229,118,221,118,220,127,215,133,209,134,206,130,203,127,202,123,198,114,192,116,179,111,174,112,172,112,164,115,149,114,132,112,126,107,123,109,117,105,109,100,115,98,118,90,126,87,137"
+      },
+      {
+        "region": "CUSCO",
+        "nombre": "COAR Cusco",
+        "direccion": "Carretera Cusco-Abancay km 948 noroeste, paralela a la pista principal, entrada a la IE Pucyura",
+        "referencia": "IE 50120 Pucyura",
+        "correo": "dirgecoarcusco@minedu.gob.pe",
+        "mapa_id": "cusco",
+        "mapa_coordenadas": "311,437,317,433,321,429,321,419,316,414,310,414,308,411,299,406,297,410,293,407,284,406,272,400,270,393,271,387,261,376,265,372,269,359,265,352,273,344,282,342,290,339,305,333,305,344,301,359,314,367,321,374,324,378,337,379,345,382,349,383,346,383,361,385,355,386,367,383,366,398,356,408,358,412,361,421,360,428,351,433,350,436,351,438,352,442,354,445,354,448,356,449,356,451,355,450,355,452,358,451,356,454,355,457,352,453,350,448,346,451,345,450,341,448,332,450,333,451,328,441,324,442,323,444,310,444,315,445"
+      },
+      {
+        "region": "HUANCAVELICA",
+        "nombre": "COAR Huancavelica",
+        "direccion": "Jirón José Gabriel Condorcanqui s/n - Santa Ana",
+        "referencia": "IE 36010 Santa Ana (al costado del estadio IPD)",
+        "correo": "digecoarhuancavelica@minedu.gob.pe",
+        "mapa_id": "huancavelica",
+        "mapa_coordenadas": "203,411,209,404,210,394,215,387,219,378,221,375,229,370,232,371,235,372,239,381,245,390,249,396,247,396,249,397,250,400,247,404,238,410,234,409,233,414,238,419,239,423,239,429,235,432,232,435,226,430,220,430,217,418,208,420,209,412"
+      },
+      {
+        "region": "HUÁNUCO",
+        "nombre": "COAR Huánuco",
+        "direccion": "Centro Poblado Canchá a 12 km de Huánuco",
+        "referencia": "Centro Experimental de Canchán, de la Universidad Nacional Hermilio Valdizán",
+        "correo": "dirgecoarhuanuco@minedu.gob.pe",
+        "mapa_id": "huanuco",
+        "mapa_coordenadas": "140,277,148,285,155,290,156,297,153,298,148,310,155,320,158,327,163,328,163,328,166,332,172,326,180,326,189,325,185,312,195,311,196,308,202,302,205,299,217,304,227,298,222,294,222,289,220,277,221,267,213,267,212,271,206,274,201,280,194,285,189,288,187,284,180,274,170,271,161,273,151,275"
+      },
+      {
+        "region": "JUNÍN",
+        "nombre": "COAR Junín",
+        "direccion": "Calle Huayna Cápac, cuadra 4",
+        "referencia": "IESTP Jaime Cerrón Palomino",
+        "correo": "dirgecoarjunin@minedu.gob.pe",
+        "mapa_id": "junin",
+        "mapa_coordenadas": "175,353,177,362,187,368,193,373,181,362,193,378,205,379,206,382,206,386,208,393,218,381,222,372,233,369,235,379,237,383,240,377,243,377,252,379,263,375,264,374,266,359,261,356,269,352,267,351,266,343,263,332,258,327,254,334,248,339,248,337,241,334,238,337,232,336,211,335,205,342,196,341,184,343,180,351,177,351,182,353"
+      },
+      {
+        "region": "LA LIBERTAD",
+        "nombre": "COAR La Libertad",
+        "direccion": "Campamento San José s/n del Proyecto Especial",
+        "referencia": "Campamento San José del Proyecto Especial Chavimochic",
+        "correo": "dirgecoarlalibertad@minedu.gob.pe",
+        "mapa_id": "lalibertad",
+        "mapa_coordenadas": "70,240,65,244,65,254,73,264,81,269,86,276,92,284,95,289,98,292,94,291,100,294,114,283,111,285,111,283,106,284,109,278,116,267,125,262,128,262,132,267,136,271,140,274,142,276,141,271,140,273,150,275,139,264,143,265,136,264,135,261,137,262,137,259,128,254,132,249,128,244,119,230,111,231,121,248,115,251,114,253,117,255,114,253,107,257,116,253,115,255,114,253,104,256,97,250,88,255,95,257,83,258,79,256,77,249,74,248"
+      },
+      {
+        "region": "LIMA METROPOLITANA",
+        "nombre": "COAR Lima Metropolitana",
+        "direccion": "Carretera central, km 24.5, Huampaní",
+        "referencia": "Centro Vacacional Huampaní",
+        "correo": "dirgecoarlima@minedu.gob.pe",
+        "mapa_id": "lima",
+        "mapa_coordenadas": "163,359,151,365,146,366,143,365,154,371,157,378,157,383,164,390,166,391,159,387,163,391,159,385,173,394,169,390,170,389,172,389,174,387,174,386,171,381,173,369,167,366,170,364,166,364"
+      },
+      {
+        "region": "LORETO",
+        "nombre": "COAR Loreto",
+        "direccion": "Av. José Abelardo Quiñones N° 2725",
+        "referencia": "Universidad Peruana del Oriente (Ex UPO)",
+        "correo": "dirgecoarloreto@minedu.gob.pe",
+        "mapa_id": "loreto",
+        "mapa_coordenadas": "198,252,196,255,191,256,194,264,189,264,186,264,183,262,181,268,181,269,180,268,181,267,181,271,179,268,180,268,179,268,179,265,184,252,178,245,180,244,172,240,169,229,171,215,176,213,184,218,186,204,182,197,168,193,167,193,160,191,158,193,154,196,140,186,134,185,137,189,131,186,117,178,114,168,115,151,115,134,112,120,113,130,106,106,111,104,119,99,124,97,130,93,138,90,139,90,143,84,156,72,169,52,174,34,179,36,175,24,165,7,172,8,173,5,189,9,198,13,205,20,207,26,210,30,218,35,218,33,228,37,230,38,233,47,241,49,239,51,246,54,246,63,242,66,252,65,254,65,260,65,264,64,272,69,275,65,279,62,280,59,283,58,282,59,283,58,289,57,308,60,314,53,326,58,336,59,344,65,329,101,329,104,340,100,343,108,349,110,352,110,347,117,343,115,338,112,329,113,318,123,315,124,299,127,294,128,274,145,264,151,263,170,255,176,257,184,265,195,258,197,243,202,241,211,243,221,239,223,237,228,233,229,227,224,223,227,225,238,217,242,213,247"
+      },
+      {
+        "region": "MOQUEGUA",
+        "nombre": "COAR Moquegua",
+        "direccion": "Av. Prolongación Mariano Lino Urquieta s/n",
+        "referencia": "ISTP Mercedes Cabello de Carbonera",
+        "correo": "dirgecoarmoquegua@minedu.gob.pe",
+        "mapa_id": "moquegua",
+        "mapa_coordenadas": "350,520,352,513,346,506,348,499,354,495,362,493,364,479,380,480,378,490,382,492,390,498,390,505,381,501,378,514,375,514,370,516,370,525,358,537,354,530"
+      },
+      {
+        "region": "PIURA",
+        "nombre": "COAR Piura",
+        "direccion": "Pasaje 15, mz. B, A. H. Nuevo Catacaos Norte, I etapa, Catacaos",
+        "referencia": "IE José Cayetano Heredia",
+        "correo": "dirgecoarpiura@minedu.gob.pe",
+        "mapa_id": "piura",
+        "mapa_coordenadas": "7,160,3,177,14,189,9,192,17,199,18,209,13,212,14,219,17,220,28,226,37,212,47,205,47,198,49,197,53,197,53,203,60,205,61,206,67,204,67,200,70,199,64,185,63,182,64,174,55,162,49,162,43,163,37,159,36,163,33,162,28,166,32,159,29,156,20,164"
+      },
+      {
+        "region": "PUNO",
+        "nombre": "COAR Puno",
+        "direccion": "Av. Panamericana N.° 943, a 17 km de Puno - carretera a Chucuito",
+        "referencia": "Seminario Nuestra Señora de Guadalupe",
+        "correo": "dirgecoarpuno@minedu.gob.pe",
+        "mapa_id": "puno",
+        "mapa_coordenadas": "367,384,367,394,364,403,358,409,359,413,360,416,360,423,358,430,355,433,351,438,355,448,358,462,362,466,365,477,375,476,380,482,382,490,389,496,388,499,391,501,389,500,398,512,407,510,408,507,409,507,414,500,417,495,426,490,416,488,418,480,413,470,412,461,410,455,414,451,406,440,406,434,409,431,412,427,411,427,418,415,414,414,416,411,415,406,413,396,412,379,393,392"
+      },
+      {
+        "region": "SAN MARTÍN",
+        "nombre": "COAR San Martín",
+        "direccion": "Jirón Alberto Miranda Calle s/n cuadra 1 barrio Zaragoza",
+        "referencia": "Frente al colegio Serafín Filomeno",
+        "correo": "dirgecoarsanmartin@minedu.gob.pe",
+        "mapa_id": "sanmartin",
+        "mapa_coordenadas": "125,215,118,221,119,229,126,237,131,252,134,256,141,260,147,266,152,275,153,270,156,269,155,271,163,270,163,266,176,274,176,268,175,274,174,268,180,264,184,256,181,250,175,243,167,228,173,225,169,213,180,215,185,217,187,213,186,211,185,204,184,201,183,201,184,198,178,194,161,191,157,195,149,194,140,186,129,185,119,178,116,182,115,191,130,199,135,201,132,204,135,205,130,208,130,213"
+      },
+      {
+        "region": "UCAYALI",
+        "nombre": "COAR Ucayali",
+        "direccion": "Pasaje Huáscar s/n PJ Micaela Bastidas",
+        "referencia": "IE 64035 Agropecuario",
+        "correo": "dirgecoarucayali@minedu.gob.pe",
+        "mapa_id": "ucayali",
+        "mapa_coordenadas": "188,264,179,272,190,288,197,289,199,284,205,278,215,268,223,267,220,279,223,293,232,299,233,313,234,314,237,326,240,327,240,332,236,338,242,338,243,337,251,340,257,329,263,332,267,348,272,344,276,345,276,341,282,342,290,339,296,336,302,333,305,338,308,338,307,330,305,327,319,329,319,325,324,324,333,316,340,309,342,299,350,290,349,275,337,288,334,291,330,290,326,296,315,298,301,299,302,296,297,288,287,282,267,283,271,281,275,274,273,274,267,266,264,260,258,257,251,251,250,245,241,236,225,225,225,236,223,240,221,243,218,244,213,246,201,254,194,258,194,265,193,266"
+      },
+      {
+        "region": "CAJAMARCA",
+        "nombre": "COAR Cajamarca",
+        "direccion": "Jirón José Pardo N.° 103",
+        "referencia": "IES Dulce Nombre de Jesús",
+        "correo": "dirgecoarcajamarca@minedu.gob.pe",
+        "mapa_id": "cajamarca",
+        "mapa_coordenadas": "83,160,82,168,84,169,84,177,87,187,84,204,94,210,104,217,103,221,111,227,113,235,117,243,117,254,103,254,100,253,92,252,83,257,83,254,73,247,73,228,67,221,73,207,69,207,64,203,64,199,63,193,64,182,67,176,73,170,72,169,78,164"
+      },
+      {
+        "region": "TUMBES",
+        "nombre": "COAR Tumbes",
+        "direccion": "Calle 24 de febrero s/n",
+        "referencia": "IE San Juan de la Virgen",
+        "correo": "dirgecoartumbes@minedu.gob.pe",
+        "mapa_id": "tumbes",
+        "mapa_coordenadas": "8,160,18,143,31,132,34,141,37,148,25,159,22,165"
+      },
+      {
+        "region": "LAMBAYEQUE",
+        "nombre": "COAR Lambayeque",
+        "direccion": "Prolongación Bolognesi 118",
+        "referencia": "IE San José",
+        "correo": "dirgecoarlambayeque@minedu.gob.pe",
+        "mapa_id": "lambayeque",
+        "mapa_coordenadas": "46,196,55,202,55,207,66,208,71,209,69,217,66,219,73,229,74,230,70,240,68,232,71,240,66,238,62,245,54,239,41,229,30,225,35,214,37,211,40,209,48,204"
+      },
+      {
+        "region": "PASCO",
+        "nombre": "COAR Pasco",
+        "direccion": "Avenida José Walijewsky, sector Churumazu",
+        "referencia": "IE Ernesto Von Müllembruck",
+        "correo": "dirgecoarpasco@minedu.gob.pe",
+        "mapa_id": "pasco",
+        "mapa_coordenadas": "167,332,176,325,178,326,182,325,187,326,191,326,185,316,190,311,194,313,205,301,221,302,223,299,231,296,232,311,235,324,243,328,239,330,235,335,229,335,223,331,213,334,205,338,193,342,185,341,179,349,172,348,171,341"
+      },
+      {
+        "region": "ICA",
+        "nombre": "COAR Ica",
+        "direccion": "Carretera Panamericana Sur km 301 al costado de Electrodunas",
+        "referencia": "IE Fermin Tanguis",
+        "correo": "dirgecoarica@minedu.gob.pe",
+        "mapa_id": "ica",
+        "mapa_coordenadas": "208,404,202,403,197,409,193,418,197,427,190,436,197,441,209,455,210,457,220,460,226,465,236,476,239,477,243,467,249,461,241,452,234,451,231,433,217,429,217,419,211,419,210,418,205,413"
+      },
+      {
+        "region": "MADRE DE DIOS",
+        "nombre": "COAR Madre de Dios",
+        "direccion": "Jirón Ica s/n",
+        "referencia": "IE Carlos Fermín Fitzcarrald",
+        "correo": "dirgecoarmadrededios@minedu.gob.pe",
+        "mapa_id": "madrededios",
+        "mapa_coordenadas": "351,294,347,292,340,315,334,315,334,318,327,319,327,323,315,328,307,327,308,334,307,338,306,351,304,365,315,368,317,372,322,377,323,376,332,380,336,383,334,378,339,383,343,383,351,386,359,385,363,384,370,386,377,387,391,391,399,390,404,385,410,379,413,373,414,368,414,366,418,363,407,348,394,331,389,325,388,320,377,319,378,322,376,321,366,324,353,322,357,317,354,313"
+      },
+      {
+        "region": "TACNA",
+        "nombre": "COAR Tacna",
+        "direccion": "Carretera Panamericana Sur, km 1305",
+        "referencia": "IE Norah Flores Torres",
+        "correo": "dirgecoartacna@minedu.gob.pe",
+        "mapa_id": "tacna",
+        "mapa_coordenadas": "372,518,385,501,389,504,395,512,399,511,399,509,408,516,407,522,402,529,404,541,388,550,362,535,372,524"
+      },
+      {
+        "region": "LIMA PROVINCIAS",
+        "nombre": "COAR Lima provincias",
+        "direccion": "Calle 5 de diciembre s/n",
+        "referencia": "IE 20340, Tamboblanco",
+        "correo": "",
+        "mapa_id": "callao",
+        "mapa_coordenadas": "134,333,131,342,143,356,142,360,150,366,157,362,165,359,173,375,174,386,175,395,175,397,178,402,185,410,192,416,194,410,198,406,206,402,210,397,207,390,207,390,207,382,201,375,198,373,190,376,188,371,187,362,183,360,177,363,176,358,176,355,172,346,166,332,158,327,149,328,144,341,145,341,138,342,137,340"
+      }
+    ]
+  },
+  "galerias": {
+    "titulo": "Galería",
+    "boton": "Ver galerías",
+    "enlace": "galeria-coar/index.php",
+    "lista": [
+      {
+        "titulo": "Minedu y programa Fulbright fortalecen la enseñanza del idioma inglés en los COAR",
+        "imagen": "galeria-coar/img/minedu-y-programa-fulbright-fortalecen-la-ensenanza-del-idioma-ingles-en-los-coar/n-1.jpg",
+        "url": "galeria-coar/detalle.html?slug=minedu-y-programa-fulbright-fortalecen-la-ensenanza-del-idioma-ingles-en-los-coar"
+      },
+      {
+        "titulo": "¡Orgullo COAR!",
+        "imagen": "galeria-coar/img/orgullo-coar-cajamarca/1.jpg",
+        "url": "galeria-coar/detalle.html?slug=orgullo-coar-cajamarca"
+      },
+      {
+        "titulo": "¡De la Red COAR para el mundo! 🏫🌏",
+        "imagen": "galeria-coar/img/de-la-red-coar-para-el-mundo/n-1.jpg",
+        "url": "galeria-coar/detalle.html?slug=de-la-red-coar-para-el-mundo"
+      },
+      {
+        "titulo": "🌎 ¡Referente de excelencia académica a nivel internacional!",
+        "imagen": "galeria-coar/img/referente-de-excelencia-academica-a-nivel-internacional/n-1.jpg",
+        "url": "galeria-coar/detalle.html?slug=referente-de-excelencia-academica-a-nivel-internacional"
+      }
+    ]
+  },
+  "publicaciones": {
+    "titulo": "Publicaciones",
+    "lista": [
+      {
+        "imagen": "imagenes/publicacionescoar-comunicados.jpg",
+        "titulo": "Comunicados",
+        "texto": "Información de interés sobre convocatorias, procesos de selección, avisos, entre otros relacionados a los COAR.",
+        "boton": "Ver comunicados",
+        "enlace": "comunicados.php"
+      },
+      {
+        "imagen": "imagenes/publicacionescoar-noticias.jpg",
+        "titulo": "Noticias",
+        "texto": "Las últimas noticias sobre actividades de nuestros estudiantes, logros y proyecciones de los COAR.",
+        "boton": "Ver noticias",
+        "enlace": "noticias.php"
+      },
+      {
+        "imagen": "imagenes/publicacionescoar-revistas.jpg",
+        "titulo": "Boletín COAR",
+        "texto": "Contenido elaborado para dar a conocer los logros, proyectos, actividades y avances de la comunidad educativa de los COAR.",
+        "boton": "Ver ediciones",
+        "enlace": "boletin.php"
+      }
+    ]
+  },
+  "equipos": {
+    "titulo": "Sé parte de los COAR",
+    "lista": [
+      {
+        "imagen": "imagenes/organizacion-1.jpg",
+        "titulo": "Equipo<br>Directivo",
+        "texto": "Conformado por el Director General y el Subdirector Académico y de Bienestar y Desarrollo Integral del Estudiante, quienes con un liderazgo pedagógico movilizan las acciones de la comunidad educativa, las mismas que se encuentran delimitadas en las normas emitidas por el Minedu."
+      },
+      {
+        "imagen": "imagenes/organizacion-2.jpg",
+        "titulo": "Equipo<br>Pedagógico",
+        "texto": "Compuesto por docentes, bibliotecólogo, asistentes de biblioteca, auxiliar académico y de laboratorio, quienes desarrollan procesos de enseñanza para el logro de aprendizajes, gestionan recursos y brindan soporte al equipo académico."
+      },
+      {
+        "imagen": "imagenes/organizacion-3.jpg",
+        "titulo": "Equipo de Bienestar y Desarrollo Integral (BYDE)",
+        "texto": "Compuesto por el coordinador psicopedagógico, coordinador de bienestar y residencia, responsable de convivencia, psicólogos, monitores de residencia y de salud, quienes orientan e implementan actividades que propician el desarrollo integral y el bienestar del estudiante."
+      },
+      {
+        "imagen": "imagenes/organizacion-4.jpg",
+        "titulo": "Equipo<br>de Apoyo",
+        "texto": "Compuesto por el responsable de servicios, técnico informático y asistente de dirección general, quienes tienen la labor de supervisar los servicios complementarios y de residencia, brindar asistencia técnica en tecnologías de la información y comunicaciones y dar soporte administrativo para el buen funcionamiento de la Dirección General."
+      }
+    ],
+    "texto": "Si te identificas con uno de nuestros equipos y cumples con los requisitos,<br>no pierdas la oportunidad de ser parte de la familia COAR.",
+    "boton": "Postula aquí",
+    "enlace": "http://www.minedu.gob.pe/transparencia/2013/cas_online.php"
+  },
+  "pie": {
+    "titulo_enlaces": "ENLACES DE INTERÉS",
+    "enlaces": [
+      {
+        "texto": "SíseVe",
+        "enlace": "http://www.siseve.pe/Web/"
+      },
+      {
+        "texto": "PRONABEC",
+        "enlace": "https://www.gob.pe/pronabec"
+      },
+      {
+        "texto": "TUNI",
+        "enlace": "https://www.tuni.pe/"
+      },
+      {
+        "texto": "Ponte en Carrera",
+        "enlace": "https://www.ponteencarrera.pe/pec-portal-web/"
+      },
+      {
+        "texto": "Somos Promo",
+        "enlace": "https://www.minedu.gob.pe/somospromo/becas-oportunidades.php"
+      }
+    ],
+    "mensaje": {
+      "texto": "Enviar mensaje",
+      "enlace": "mailto:consultascoar@minedu.gob.pe"
+    },
+    "libro": {
+      "texto": "Libro de<br>Reclamaciones",
+      "enlace": "https://www.minedu.gob.pe/libro-de-reclamaciones/"
+    },
+    "titulo_redes": "SÍGUENOS EN:",
+    "redes": [
+      {
+        "icono": "fab fa-facebook-f",
+        "enlace": "https://www.facebook.com/mineduperu"
+      },
+      {
+        "icono": "fab fa-twitter",
+        "enlace": "https://twitter.com/MineduPeru"
+      },
+      {
+        "icono": "fab fa-instagram",
+        "enlace": "https://www.instagram.com/mineduperu/"
+      },
+      {
+        "icono": "fab fa-linkedin-in",
+        "enlace": "https://www.linkedin.com/company/ministerio-de-educacion-peru"
+      },
+      {
+        "icono": "fab fa-youtube",
+        "enlace": "https://www.youtube.com/mineduperu01"
+      },
+      {
+        "icono": "fab fa-tiktok",
+        "enlace": "https://www.tiktok.com/@minedupe"
+      }
+    ],
+    "direccion": "Calle Del Comercio 193, San Borja - Lima, Perú",
+    "telefonos": "989 183 099 / 983 098 942 / 989 183 703",
+    "correo": "webmaster@minedu.gob.pe",
+    "titulo_horario": "Horarios de atención:",
+    "horario": "de lunes a viernes de 8:30 a. m. a 5:00 p. m.",
+    "derechos": "2022 © Todos los derechos reservados"
+  }
+}
